@@ -35,6 +35,31 @@ Currently focused on **Java Full Stack Development**, I'm strengthening my skill
 I enjoy solving problems through code, learning by building real-world applications, and continuously improving as a developer.
 
 ---
+
+## 🚀 Featured Project
+
+<h3>
+  <img src="https://raw.githubusercontent.com/Suryansh-Paul/EvanzoFlow/main/frontend/public/favicon.svg" alt="EvanzoFlow logo" width="28" height="28" />&nbsp;&nbsp;<a href="https://github.com/Suryansh-Paul/EvanzoFlow">EvanzoFlow</a> — AI-Powered Job Portal &amp; Career Pipeline
+</h3>
+
+
+<p>
+  <a href="https://evanzoflow.vercel.app"><img src="https://img.shields.io/badge/Live_App-evanzoflow.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="EvanzoFlow Live App"/></a>&nbsp;
+  <a href="https://github.com/Suryansh-Paul/EvanzoFlow"><img src="https://img.shields.io/badge/Source_Code-GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" alt="EvanzoFlow GitHub Repo"/></a>&nbsp;
+  <a href="https://evanzoflow-api.onrender.com/api/jobs"><img src="https://img.shields.io/badge/Live_API-/api/jobs-0F172A?style=for-the-badge&logo=render&logoColor=white" alt="EvanzoFlow Live API"/></a>
+</p>
+
+An **AI-powered full-stack job portal and career pipeline tracking platform** built with **Spring Boot**, **React (Vite)**, **TiDB Cloud**, **Upstash Redis**, **Cloudinary**, and **Google Gemini AI**. It brings together role-based job discovery, company directories, application and interview pipelines, resume management, live ESCO skill autocomplete, and Gemini-powered AI career tools in one cloud-deployed monorepo.
+
+* **AI Career Suite (Gemini AI):** AI Resume Analyzer (with server-side PDF text extraction), AI Job Description (JD) Generator, and AI Job-Fit Matching & scoring.
+* **Hiring & Career Pipeline:** Paginated job discovery and filtering (`GET /api/jobs`), company directory with verification flags, application status tracking, interview scheduling (with optional Google Maps location preview), and aggregated dashboard metrics.
+* **Auth & Security:** Separate Candidate and Employer route gates, stateless HS256 JWT authentication, BCrypt password hashing, strict CORS allowlist, and TLS-encrypted database and Redis connections.
+* **Cloud Media & Live Skills:** Avatar and PDF/DOCX resume uploads via **Cloudinary**, **Upstash Redis** caching (`GET`/`SET`/`UNLINK`), and live **ESCO Skills API** autocomplete proxied through Vercel (`/esco-api`).
+* **Deployment:** Frontend on **Vercel**; Dockerized Spring Boot backend on **Render**, co-located with **TiDB Cloud** (MySQL-compatible) and **Upstash Redis** in **Singapore (`ap-southeast-1`)**. *(Render free-tier backends spin down when idle, so the first wake-up request typically takes ~50 seconds or more.)*
+
+**Stack:** `Java` `Spring Boot` `Spring Security` `JWT` `Spring Data JPA` `React` `Vite` `Tailwind CSS` `TiDB Cloud (MySQL)` `Upstash Redis` `Cloudinary` `Google Gemini AI` `ESCO API` `Docker` `Vercel` `Render`
+
+---
 <br>
 
 
@@ -232,8 +257,6 @@ I enjoy solving problems through code, learning by building real-world applicati
 
 
 > *"Building projects, learning consistently, and improving one step at a time."*
-
-</div>
 
 <br>
 
